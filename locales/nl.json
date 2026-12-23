@@ -1,0 +1,21 @@
+{
+    "target": {
+        "ignite": "Lont aansteken",
+        "pickup": "Oppakken"
+    },
+    "progress": {
+        "place": "Vuurwerk neerzetten...",
+        "light": "Lont aansteken..."
+    },
+    "notify": {
+        "vehicle": "Je kunt dit niet in een auto afsteken.",
+        "cant": "Je kunt dit nu niet afsteken.",
+        "indoor": "Ga naar buiten, binnen kun je dit niet afsteken.",
+        "cooldown": "Wacht even.",
+        "no_item": "Je hebt dit niet bij je.",
+        "failed": "Afsteken mislukt.",
+        "step_back": "De lont brandt, ga achteruit!",
+        "no_space": "Hier is geen ruimte voor.",
+        "no_lighter": "Je hebt een aansteker nodig."
+    }
+}

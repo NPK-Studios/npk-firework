@@ -1,0 +1,21 @@
+{
+    "target": {
+        "ignite": "Lunte anzünden",
+        "pickup": "Aufheben"
+    },
+    "progress": {
+        "place": "Feuerwerk wird aufgestellt...",
+        "light": "Lunte wird angezündet..."
+    },
+    "notify": {
+        "vehicle": "Im Auto kannst du das nicht zünden.",
+        "cant": "Du kannst das gerade nicht zünden.",
+        "indoor": "Geh nach draußen, drinnen kannst du das nicht zünden.",
+        "cooldown": "Warte einen Moment.",
+        "no_item": "Du hast das nicht dabei.",
+        "failed": "Zünden fehlgeschlagen.",
+        "step_back": "Die Lunte brennt, geh zurück!",
+        "no_space": "Dafür ist hier kein Platz.",
+        "no_lighter": "Du brauchst ein Feuerzeug."
+    }
+}

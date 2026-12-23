@@ -1,0 +1,21 @@
+{
+    "target": {
+        "ignite": "Zapálit doutnák",
+        "pickup": "Sebrat"
+    },
+    "progress": {
+        "place": "Stavíš ohňostroj...",
+        "light": "Zapaluješ doutnák..."
+    },
+    "notify": {
+        "vehicle": "V autě to nezapálíš.",
+        "cant": "Teď to nemůžeš zapálit.",
+        "indoor": "Jdi ven, uvnitř to nezapálíš.",
+        "cooldown": "Chvíli počkej.",
+        "no_item": "Nemáš to u sebe.",
+        "failed": "Nepodařilo se zapálit.",
+        "step_back": "Doutnák hoří, ustup!",
+        "no_space": "Nemáš na to místo.",
+        "no_lighter": "Potřebuješ zapalovač."
+    }
+}

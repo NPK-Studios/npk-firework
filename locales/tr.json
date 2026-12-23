@@ -1,0 +1,21 @@
+{
+    "target": {
+        "ignite": "Fitili yak",
+        "pickup": "Al"
+    },
+    "progress": {
+        "place": "Havai fişek kuruluyor...",
+        "light": "Fitil yakılıyor..."
+    },
+    "notify": {
+        "vehicle": "Bunu araçta yakamazsın.",
+        "cant": "Bunu şu an yakamazsın.",
+        "indoor": "Dışarı çık, bunu içeride yakamazsın.",
+        "cooldown": "Biraz bekle.",
+        "no_item": "Bu üzerinde yok.",
+        "failed": "Yakılamadı.",
+        "step_back": "Fitil yanıyor, geri çekil!",
+        "no_space": "Bunun için yer yok.",
+        "no_lighter": "Çakmağa ihtiyacın var."
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "target": {
+        "ignite": "Allumer la mèche",
+        "pickup": "Ramasser"
+    },
+    "progress": {
+        "place": "Installation du feu d'artifice...",
+        "light": "Allumage de la mèche..."
+    },
+    "notify": {
+        "vehicle": "Tu ne peux pas allumer ça dans une voiture.",
+        "cant": "Tu ne peux pas allumer ça maintenant.",
+        "indoor": "Sors dehors, tu ne peux pas allumer ça à l'intérieur.",
+        "cooldown": "Attends un instant.",
+        "no_item": "Tu ne l'as pas sur toi.",
+        "failed": "Échec de l'allumage.",
+        "step_back": "La mèche brûle, recule !",
+        "no_space": "Il n'y a pas de place pour ça.",
+        "no_lighter": "Il te faut un briquet."
+    }
+}

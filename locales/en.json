@@ -1,0 +1,21 @@
+{
+    "target": {
+        "ignite": "Light the fuse",
+        "pickup": "Pick up"
+    },
+    "progress": {
+        "place": "Setting up the firework...",
+        "light": "Lighting the fuse..."
+    },
+    "notify": {
+        "vehicle": "You can't light this in a car.",
+        "cant": "You can't light this right now.",
+        "indoor": "Go outside, you can't light this indoors.",
+        "cooldown": "Wait a moment.",
+        "no_item": "You don't have it on you.",
+        "failed": "Failed to light it.",
+        "step_back": "The fuse is burning, step back!",
+        "no_space": "You don't have space for it.",
+        "no_lighter": "You need a lighter."
+    }
+}

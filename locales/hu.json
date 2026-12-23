@@ -1,0 +1,21 @@
+{
+    "target": {
+        "ignite": "Kanóc meggyújtása",
+        "pickup": "Felvétel"
+    },
+    "progress": {
+        "place": "Tűzijáték felállítása...",
+        "light": "Kanóc meggyújtása..."
+    },
+    "notify": {
+        "vehicle": "Autóban ezt nem gyújthatod meg.",
+        "cant": "Most nem gyújthatod meg.",
+        "indoor": "Menj ki, bent ezt nem gyújthatod meg.",
+        "cooldown": "Várj egy kicsit.",
+        "no_item": "Nincs nálad.",
+        "failed": "Nem sikerült meggyújtani.",
+        "step_back": "Ég a kanóc, lépj hátrébb!",
+        "no_space": "Nincs ehhez hely.",
+        "no_lighter": "Kell egy öngyújtó."
+    }
+}

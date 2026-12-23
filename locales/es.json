@@ -1,0 +1,21 @@
+{
+    "target": {
+        "ignite": "Encender la mecha",
+        "pickup": "Recoger"
+    },
+    "progress": {
+        "place": "Colocando el fuego artificial...",
+        "light": "Encendiendo la mecha..."
+    },
+    "notify": {
+        "vehicle": "No puedes encender esto en un coche.",
+        "cant": "No puedes encender esto ahora.",
+        "indoor": "Sal fuera, no puedes encender esto dentro.",
+        "cooldown": "Espera un momento.",
+        "no_item": "No lo llevas encima.",
+        "failed": "No se pudo encender.",
+        "step_back": "¡La mecha está ardiendo, aléjate!",
+        "no_space": "No hay espacio para esto.",
+        "no_lighter": "Necesitas un mechero."
+    }
+}

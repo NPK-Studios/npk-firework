@@ -1,0 +1,21 @@
+{
+    "target": {
+        "ignite": "Acender o pavio",
+        "pickup": "Apanhar"
+    },
+    "progress": {
+        "place": "A montar o fogo de artifício...",
+        "light": "A acender o pavio..."
+    },
+    "notify": {
+        "vehicle": "Não podes acender isto num carro.",
+        "cant": "Não podes acender isto agora.",
+        "indoor": "Vai lá para fora, não podes acender isto dentro.",
+        "cooldown": "Espera um momento.",
+        "no_item": "Não tens isso contigo.",
+        "failed": "Não foi possível acender.",
+        "step_back": "O pavio está a arder, afasta-te!",
+        "no_space": "Não há espaço para isto.",
+        "no_lighter": "Precisas de um isqueiro."
+    }
+}

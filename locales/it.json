@@ -1,0 +1,21 @@
+{
+    "target": {
+        "ignite": "Accendi la miccia",
+        "pickup": "Raccogli"
+    },
+    "progress": {
+        "place": "Stai posizionando il fuoco d'artificio...",
+        "light": "Stai accendendo la miccia..."
+    },
+    "notify": {
+        "vehicle": "Non puoi accenderlo in macchina.",
+        "cant": "Non puoi accenderlo adesso.",
+        "indoor": "Esci all'aperto, non puoi accenderlo al chiuso.",
+        "cooldown": "Aspetta un momento.",
+        "no_item": "Non ce l'hai con te.",
+        "failed": "Accensione fallita.",
+        "step_back": "La miccia brucia, allontanati!",
+        "no_space": "Non c'è spazio per questo.",
+        "no_lighter": "Ti serve un accendino."
+    }
+}

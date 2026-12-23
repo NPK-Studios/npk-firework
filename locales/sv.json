@@ -1,0 +1,21 @@
+{
+    "target": {
+        "ignite": "Tänd stubinen",
+        "pickup": "Plocka upp"
+    },
+    "progress": {
+        "place": "Ställer upp fyrverkeriet...",
+        "light": "Tänder stubinen..."
+    },
+    "notify": {
+        "vehicle": "Du kan inte tända det här i en bil.",
+        "cant": "Du kan inte tända det här just nu.",
+        "indoor": "Gå ut, du kan inte tända det här inomhus.",
+        "cooldown": "Vänta en stund.",
+        "no_item": "Du har inte det på dig.",
+        "failed": "Det gick inte att tända.",
+        "step_back": "Stubinen brinner, backa!",
+        "no_space": "Det finns ingen plats för det här.",
+        "no_lighter": "Du behöver en tändare."
+    }
+}

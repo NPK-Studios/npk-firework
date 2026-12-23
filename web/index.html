@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+</head>
+<body>
+<script>
+window.addEventListener('message', (event) => {
+    const data = event.data;
+
+    if (data.action !== 'sound') return;
+
+    const audio = new Audio(`sounds/${data.file}`);
+    audio.volume = Math.min(Math.max(data.volume, 0), 1);
+    audio.play().catch(() => {});
+});
+</script>
+</body>
+</html>

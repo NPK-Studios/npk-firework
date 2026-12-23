@@ -1,0 +1,21 @@
+{
+    "target": {
+        "ignite": "点燃引线",
+        "pickup": "捡起"
+    },
+    "progress": {
+        "place": "正在放置烟花...",
+        "light": "正在点燃引线..."
+    },
+    "notify": {
+        "vehicle": "车内无法点燃。",
+        "cant": "现在无法点燃。",
+        "indoor": "请到室外，室内无法点燃。",
+        "cooldown": "请稍等。",
+        "no_item": "你身上没有这个。",
+        "failed": "点燃失败。",
+        "step_back": "引线在燃烧，快后退！",
+        "no_space": "这里没有空间。",
+        "no_lighter": "你需要一个打火机。"
+    }
+}

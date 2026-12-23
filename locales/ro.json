@@ -1,0 +1,21 @@
+{
+    "target": {
+        "ignite": "Aprinde fitilul",
+        "pickup": "Ridică"
+    },
+    "progress": {
+        "place": "Așezi artificiul...",
+        "light": "Aprinzi fitilul..."
+    },
+    "notify": {
+        "vehicle": "Nu poți aprinde asta în mașină.",
+        "cant": "Nu poți aprinde asta acum.",
+        "indoor": "Ieși afară, nu poți aprinde asta înăuntru.",
+        "cooldown": "Așteaptă puțin.",
+        "no_item": "Nu ai asta la tine.",
+        "failed": "Nu s-a putut aprinde.",
+        "step_back": "Fitilul arde, dă-te înapoi!",
+        "no_space": "Nu ai loc pentru asta.",
+        "no_lighter": "Ai nevoie de o brichetă."
+    }
+}

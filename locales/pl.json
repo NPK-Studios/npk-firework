@@ -1,0 +1,21 @@
+{
+    "target": {
+        "ignite": "Podpal lont",
+        "pickup": "Zabierz"
+    },
+    "progress": {
+        "place": "Ustawiasz fajerwerk...",
+        "light": "Podpalasz lont..."
+    },
+    "notify": {
+        "vehicle": "Nie odpalisz tego w aucie.",
+        "cant": "Nie możesz teraz tego odpalić.",
+        "indoor": "Wyjdź na zewnątrz, w środku tego nie odpalisz.",
+        "cooldown": "Poczekaj chwilę.",
+        "no_item": "Nie masz tego przy sobie.",
+        "failed": "Nie udało się odpalić.",
+        "step_back": "Lont się pali, odsuń się!",
+        "no_space": "Nie masz na to miejsca.",
+        "no_lighter": "Potrzebujesz zapalniczki."
+    }
+}
