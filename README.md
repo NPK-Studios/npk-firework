@@ -1,64 +1,64 @@
 # 🎆 NPK Firework
 
-Fajerwerki na serwery **FiveM** od **NPK Studios**. Gracze stawiają rakiety i baterie, podpalają lont i razem oglądają pokaz, a na niebie pojawia się świecący napis noworoczny.
+Fireworks for **FiveM** servers by **NPK Studios**. Players set up rockets and batteries, light the fuse and watch the show together, while a glowing New Year's message lights up the sky.
 
-📖 **Dokumentacja:** [docs.npkstudios.pl](https://docs.npkstudios.pl/fivem/npk-firework)
-💬 **Discord / Support:** [Dołącz do nas](https://discord.gg/7kmYqtYHsn)
+📖 **Documentation:** [docs.npkstudios.pl](https://docs.npkstudios.pl/fivem/npk-firework)
+💬 **Discord / Support:** [Join us](https://discord.gg/7kmYqtYHsn)
 
 ---
 
-## ✨ Funkcje
+## ✨ Features
 
-- 6 fajerwerków stawianych na ziemi: rakiety, baterie i fontanna, z własnymi modelami
-- Petarda i Kobra 6 do rzucania, z obrażeniami jak od granatu (tylko `ox_inventory`)
-- Rakieta 2027, która układa na niebie napis „Szczęśliwego Nowego Roku 2027”, z własnym tekstem i kolorami w configu
-- Kto stanie na odpalanej rakiecie, baterii albo petardzie, ginie od wybuchu
-- Podpalanie zapalniczką, z animacją i paskiem postępu
-- Pokaz widoczny dla wszystkich graczy w pobliżu
-- Obsługa 12 ekwipunków przez `npk-bridge`
-- 20 języków
+- 6 ground-placed fireworks: rockets, batteries and a fountain, all with custom models
+- Throwable Firecracker and Kobra 6 that deal grenade-like damage (`ox_inventory` only)
+- 2027 rocket that spells out "Szczęśliwego Nowego Roku 2027" (Polish for "Happy New Year 2027") in the sky, with text and colors you can change in the config
+- Anyone standing on a rocket, battery or firecracker when it goes off is killed by the explosion
+- Lighting with a lighter, complete with an animation and progress bar
+- Show visible to all nearby players
+- Support for 12 inventories through `npk-bridge`
+- 20 languages
 
-## 📋 Wymagania
+## 📋 Requirements
 
 - OneSync
 - [ox_lib](https://github.com/overextended/ox_lib)
 - [npk-bridge](https://docs.npkstudios.pl/fivem/npk-bridge)
-- Ekwipunek i target obsługiwane przez `npk-bridge`
+- An inventory and target supported by `npk-bridge`
 
-## 📦 Instalacja
+## 📦 Installation
 
-1. Pobierz najnowszą wersję.
-2. Wrzuć folder `npk-firework` do katalogu `resources/` na serwerze.
-3. Dodaj przedmioty do ekwipunku. Gotowy kod dla każdego z nich jest w folderze [`install/`](install/INSTALL.md).
-4. Skopiuj grafiki z `images/` do folderu grafik ekwipunku.
-5. Dodaj do `server.cfg`, po ekwipunku i targecie:
+1. Download the latest release.
+2. Place the `npk-firework` folder in your server's `resources/` directory.
+3. Add the items to your inventory. Ready-made code for each supported inventory is in the [`install/`](install/INSTALL.md) folder.
+4. Copy the images from `images/` to your inventory's image folder.
+5. Add the following to your `server.cfg`, after your inventory and target:
    ```cfg
    ensure ox_lib
    ensure npk-bridge
    ensure npk-firework
    ```
-6. Skonfiguruj skrypt w pliku `shared/config.lua` według [dokumentacji](https://docs.npkstudios.pl/fivem/npk-firework/konfiguracja).
-7. Zrestartuj serwer.
+6. Configure the script in `shared/config.lua` by following the [documentation](https://docs.npkstudios.pl/fivem/npk-firework/konfiguracja).
+7. Restart your server.
 
-## 🎇 Jak odpalić
+## 🎇 How to use
 
-1. Użyj fajerwerku z ekwipunku na zewnątrz, a postać postawi go przed sobą.
-2. Mając zapalniczkę, wyceluj w niego targetem i wybierz **Podpal lont**.
-3. Odsuń się, zanim lont się dopali!
+1. Use a firework from your inventory while outdoors, and your character will place it in front of them.
+2. With a lighter on you, target the firework and select **Light the fuse**.
+3. Step back before the fuse burns out!
 
-Petardę i Kobrę weź do ręki i rzuć, zapalniczka nie jest potrzebna.
+To use the Firecracker or Kobra 6, just equip it and throw it. No lighter needed.
 
-## 📚 Dokumentacja
+## 📚 Documentation
 
-Pełna instrukcja konfiguracji, wymagania i przykłady, po polsku, angielsku i niemiecku:
+Full configuration guide, requirements and examples in Polish, English and German:
 👉 **https://docs.npkstudios.pl/fivem/npk-firework**
 
-## 🆘 Wsparcie
+## 🆘 Support
 
-Masz problem lub pytanie? Wbij na nasz Discord:
+Got a problem or a question? Join our Discord:
 👉 **https://discord.gg/7kmYqtYHsn**
 
-Błędy możesz też zgłaszać w zakładce [Issues](../../issues).
+You can also report bugs in the [Issues](../../issues) tab.
 
 ---
 
