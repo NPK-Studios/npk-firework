@@ -24,14 +24,11 @@ server_scripts {
     'modules/**/server.lua',
 }
 
-ui_page 'web/index.html'
+ui_page 'web/dist/index.html'
 
 files {
     'locales/*.json',
-    'web/index.html',
-    'web/text.html',
-    'web/fonts/*.ttf',
-    'web/sounds/*.ogg',
+    'web/dist/**',
     'stream/npk_newyear.ytyp',
 }
 

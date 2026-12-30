@@ -124,4 +124,4 @@ text = {
 
 Wysokość napisu to `height` tej rakiety. Napis widzą gracze do `Config.SyncRange` metrów od niej (domyślnie 350). To samo pole `text` możesz dodać do każdej innej rakiety.
 
-Czcionka Lobster jest w `web/fonts/`, na licencji SIL Open Font License (`web/fonts/OFL.txt`).
+Czcionka Lobster jest w `web/public/fonts/`, na licencji SIL Open Font License (`web/public/fonts/OFL.txt`).

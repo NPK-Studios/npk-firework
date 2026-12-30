@@ -1,0 +1,1 @@
+import"./modulepreload-polyfill-B5Qt9EMX.js";window.addEventListener("message",({data:e})=>{if(e.action!=="sound"||!e.file)return;const i=new Audio(`sounds/${e.file}`);i.volume=Math.min(Math.max(e.volume??1,0),1),i.play().catch(()=>{})});
