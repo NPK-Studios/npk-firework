@@ -1,6 +1,6 @@
 SkyText = {}
 
-local URL = ('https://cfx-nui-%s/web/dist/text.html'):format(cache.resource)
+local URL = ('https://cfx-nui-%s/web/dist/index.html?dui=1'):format(cache.resource)
 local WIDTH, HEIGHT = 1536, 768
 
 local screens = {}
