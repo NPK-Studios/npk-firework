@@ -15,6 +15,8 @@ local function broadcast(data)
 
         if ped ~= 0 and #(GetEntityCoords(ped) - data.to) <= Config.SyncRange then
             TriggerClientEvent('npk-firework:fireworks:play', tonumber(player), data)
+        elseif Config.Fireworks[data.name].prop then
+            TriggerClientEvent('npk-firework:fireworks:removed', tonumber(player), data.id)
         end
     end
 end
